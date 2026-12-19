@@ -1,8 +1,19 @@
 # SolarED: simulador interactivo del Sistema Solar
 
+<p align="center"><img src="docs/portada.jpg" alt="SolarED" width="560"></p>
+
 Simulador educativo del Sistema Solar hecho en **Unity 6**. Su objetivo es acercar la astronomía a quien la estudia: el usuario recorre el sistema, controla el paso del tiempo y se acerca a cada planeta para ver sus datos reales.
 
-> Este repositorio guarda la **documentación** del proyecto: el reporte final y la planificación. El proyecto de Unity no está incluido.
+## Probarlo
+
+**[Descargar para Windows](https://github.com/berdiiieee/solared/releases/latest)**. Descomprime el zip y abre `SolarED.exe`.
+
+| | |
+|---|---|
+| ![Menú principal](docs/capturas/menu.jpg) | ![El sistema visto desde arriba](docs/capturas/sistema-arriba.jpg) |
+| ![Júpiter de cerca](docs/capturas/jupiter.jpg) | ![Ficha de Júpiter junto al Sol](docs/capturas/sistema.jpg) |
+
+> Este repositorio guarda la documentación del proyecto (el reporte final y la planificación) y la versión compilada para Windows en *Releases*. El código fuente de Unity no está incluido.
 
 ## Qué resuelve
 
